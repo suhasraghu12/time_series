@@ -1,0 +1,22 @@
+data:
+  path: data/ETTh1.csv
+  target_col: OT
+
+model:
+  d_model: 64
+  n_heads: 4
+  n_encoder_layers: 2
+  d_ff: 256
+  dropout: 0.1
+
+training:
+  batch_size: 32
+  lr: 0.0001
+  epochs: 50
+  patience: 10
+  grad_clip: 1.0
+
+experiment:
+  lookback_windows: [24, 48, 96, 192]
+  forecast_horizon: 24
+  seed: 42

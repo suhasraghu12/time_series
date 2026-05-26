@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Data and heavy outputs (keeps directories but ignores heavy files)
+data/*
+!data/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+results/*
+!results/.gitkeep
+plots/*
+!plots/.gitkeep
+
+# IDEs and editors
+.vscode/
+.idea/
+.DS_Store
